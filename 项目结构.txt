@@ -1,0 +1,19 @@
+rock_socketed_pile_calculator/
+├── calculator/
+│   ├── __init__.py
+│   ├── core.py          # 核心计算逻辑
+│   ├── data_classes.py  # 数据类定义
+│   └── config.py        # 配置参数和常量
+├── gui/
+│   ├── __init__.py
+│   ├── main_window.py   # 主界面
+│   └── widgets.py       # 自定义组件
+├── tests/
+│   ├── __init__.py
+│   └── test_calculations.py  # 计算逻辑测试
+├── examples/
+│   └── sample_inputs.json    # 示例输入数据
+├── .gitignore
+├── LICENSE
+├── README.md
+└── main.py              # 程序入口
